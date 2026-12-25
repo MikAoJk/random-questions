@@ -528,5 +528,480 @@
     "id": 105,
     "question": "Hvem malte Mona Lisa?",
     "answer": "Leonardo da Vinci"
+  },
+  {
+    "id": 106,
+    "question": "Hvilken norsk by kalles ofte ‘Rosenes by’?",
+    "answer": "Molde"
+  },
+  {
+    "id": 107,
+    "question": "Hvilken elv slynger seg gjennom Trondheim sentrum før den renner ut i Trondheimsfjorden?",
+    "answer": "Nidelva"
+  },
+  {
+    "id": 108,
+    "question": "Hva heter Norges dypeste innsjø?",
+    "answer": "Hornindalsvatnet"
+  },
+  {
+    "id": 109,
+    "question": "Mellom hvilke to stasjoner går Flåmsbana?",
+    "answer": "Flåm og Myrdal"
+  },
+  {
+    "id": 110,
+    "question": "Hva heter fjellplatået som rager 604 meter over Lysefjorden i Rogaland?",
+    "answer": "Preikestolen"
+  },
+  {
+    "id": 111,
+    "question": "Hvilken norsk by ble gjenreist i jugendstil etter en stor bybrann i 1904?",
+    "answer": "Ålesund"
+  },
+  {
+    "id": 112,
+    "question": "På hvilken norsk øy ligger vulkanen Beerenberg?",
+    "answer": "Jan Mayen"
+  },
+  {
+    "id": 113,
+    "question": "Hvilken isbre er Nigardsbreen og Briksdalsbreen brearmer av?",
+    "answer": "Jostedalsbreen"
+  },
+  {
+    "id": 114,
+    "question": "Hvilken øygruppe hører Røst, Værøy og Vestvågøy til?",
+    "answer": "Lofoten"
+  },
+  {
+    "id": 115,
+    "question": "Hvilket land deler Norge sin lengste landegrense med?",
+    "answer": "Sverige"
+  },
+  {
+    "id": 116,
+    "question": "Hvilke to land deler den karibiske øya Hispaniola?",
+    "answer": "Haiti og Den dominikanske republikk"
+  },
+  {
+    "id": 117,
+    "question": "Hva heter sundet som skiller den europeiske og den asiatiske delen av Istanbul?",
+    "answer": "Bosporos"
+  },
+  {
+    "id": 118,
+    "question": "Hvilken europeisk hovedstad ligger ved munningen av elven Tejo?",
+    "answer": "Lisboa"
+  },
+  {
+    "id": 119,
+    "question": "Hvilket land er på alle kanter omgitt av Sør-Afrika?",
+    "answer": "Lesotho"
+  },
+  {
+    "id": 120,
+    "question": "Hvilken fjellkjede danner en naturlig grense mellom Frankrike og Spania?",
+    "answer": "Pyreneene"
+  },
+  {
+    "id": 121,
+    "question": "I hvilket land ligger oldtidsbyen Petra, kjent for sine fasader hogd rett inn i fjellet?",
+    "answer": "Jordan"
+  },
+  {
+    "id": 122,
+    "question": "Hva heter ørkenen som strekker seg over deler av både Mongolia og Kina?",
+    "answer": "Gobiørkenen"
+  },
+  {
+    "id": 123,
+    "question": "Hvilket asiatisk land har en hvit drage på et gult og oransje flagg?",
+    "answer": "Bhutan"
+  },
+  {
+    "id": 124,
+    "question": "Hvilke to hav forbinder Suezkanalen?",
+    "answer": "Middelhavet og Rødehavet"
+  },
+  {
+    "id": 125,
+    "question": "Hva heter hovedstaden i New Zealand?",
+    "answer": "Wellington"
+  },
+  {
+    "id": 126,
+    "question": "Hvor ble den norske Grunnloven vedtatt i 1814?",
+    "answer": "På Eidsvoll"
+  },
+  {
+    "id": 127,
+    "question": "Hvilket kongenavn tok den danske prins Carl da han ble konge av Norge i 1905?",
+    "answer": "Haakon VII"
+  },
+  {
+    "id": 128,
+    "question": "Hvilken norsk konge falt i slaget på Stiklestad i 1030?",
+    "answer": "Olav Haraldsson (Olav den hellige)"
+  },
+  {
+    "id": 129,
+    "question": "Hva het skipet som Fridtjof Nansen lot fryse fast i polisen i 1893?",
+    "answer": "Fram"
+  },
+  {
+    "id": 130,
+    "question": "I hvilket år fikk kvinner i Norge allmenn stemmerett ved stortingsvalg?",
+    "answer": "1913"
+  },
+  {
+    "id": 131,
+    "question": "Hvilken by ble sammen med Herculaneum begravd da Vesuv hadde utbrudd i år 79?",
+    "answer": "Pompeii"
+  },
+  {
+    "id": 132,
+    "question": "Hvilken mur ble symbolet på delingen av Tyskland under den kalde krigen?",
+    "answer": "Berlinmuren"
+  },
+  {
+    "id": 133,
+    "question": "Hva het den første kunstige satellitten som ble sendt i bane rundt jorda?",
+    "answer": "Sputnik 1"
+  },
+  {
+    "id": 134,
+    "question": "Hvilken britisk sykepleier ble kjent som ‘damen med lampen’ under Krimkrigen?",
+    "answer": "Florence Nightingale"
+  },
+  {
+    "id": 135,
+    "question": "Hvilket folk bygde Machu Picchu i dagens Peru?",
+    "answer": "Inkaene"
+  },
+  {
+    "id": 136,
+    "question": "Hva heter Saturns største måne?",
+    "answer": "Titan"
+  },
+  {
+    "id": 137,
+    "question": "Hvilken planet i solsystemet vårt bruker kortest tid på en runde rundt sola?",
+    "answer": "Merkur"
+  },
+  {
+    "id": 138,
+    "question": "Hvilket grunnstoff har det kjemiske symbolet K?",
+    "answer": "Kalium"
+  },
+  {
+    "id": 139,
+    "question": "Hva kalles det når et stoff går direkte fra fast form til gass uten å bli flytende først?",
+    "answer": "Sublimasjon"
+  },
+  {
+    "id": 140,
+    "question": "Hva kalles kraften som holder en kork flytende i vann?",
+    "answer": "Oppdrift"
+  },
+  {
+    "id": 141,
+    "question": "Hva måler man med et barometer?",
+    "answer": "Lufttrykk"
+  },
+  {
+    "id": 142,
+    "question": "Hva kalles fenomenet som gjør at sirenen på en ambulanse høres dypere ut idet den passerer deg?",
+    "answer": "Dopplereffekten"
+  },
+  {
+    "id": 143,
+    "question": "Hvilket metall er flytende ved 20 grader celsius og normalt lufttrykk?",
+    "answer": "Kvikksølv"
+  },
+  {
+    "id": 144,
+    "question": "Hva heter galaksen som solsystemet vårt er en del av?",
+    "answer": "Melkeveien"
+  },
+  {
+    "id": 145,
+    "question": "Hva kalles punktet på jordoverflaten rett over stedet der et jordskjelv begynner?",
+    "answer": "Episenteret"
+  },
+  {
+    "id": 146,
+    "question": "Hvilken fugl er kjent for ropet ‘ko-ko’ og for å legge egg i andre fuglers reir?",
+    "answer": "Gjøken"
+  },
+  {
+    "id": 147,
+    "question": "Hva heter det grønne fargestoffet i planter som fanger opp lys til fotosyntesen?",
+    "answer": "Klorofyll"
+  },
+  {
+    "id": 148,
+    "question": "Hvilket av trærne gran, furu og lerk feller alle nålene om høsten?",
+    "answer": "Lerk"
+  },
+  {
+    "id": 149,
+    "question": "Hva kalles metoden flaggermus bruker når de finner veien ved å sende ut lyder og lytte til ekkoet?",
+    "answer": "Ekkolokalisering"
+  },
+  {
+    "id": 150,
+    "question": "Hva er det lange, spiralformede ‘hornet’ til narhvalen egentlig?",
+    "answer": "En støttann"
+  },
+  {
+    "id": 151,
+    "question": "Hvilken gnager bygger demninger av greiner og gjørme i norske vassdrag?",
+    "answer": "Beveren"
+  },
+  {
+    "id": 152,
+    "question": "Hvilken fugl er Norges nasjonalfugl?",
+    "answer": "Fossekallen"
+  },
+  {
+    "id": 153,
+    "question": "Hva kalles larvene til frosker og padder?",
+    "answer": "Rumpetroll"
+  },
+  {
+    "id": 154,
+    "question": "Hvilken fiskeart tilhører skreien?",
+    "answer": "Torsk"
+  },
+  {
+    "id": 155,
+    "question": "Hva heter verdens største nålevende haiart?",
+    "answer": "Hvalhaien"
+  },
+  {
+    "id": 156,
+    "question": "Hvem skrev romantrilogien ‘Kristin Lavransdatter’?",
+    "answer": "Sigrid Undset"
+  },
+  {
+    "id": 157,
+    "question": "I hvilket skuespill av Henrik Ibsen forlater Nora ektemannen Torvald?",
+    "answer": "Et dukkehjem"
+  },
+  {
+    "id": 158,
+    "question": "Hvilken finsk forfatter og illustratør skapte mummitrollene?",
+    "answer": "Tove Jansson"
+  },
+  {
+    "id": 159,
+    "question": "Hvem skrev krimromanene om politietterforskeren Harry Hole?",
+    "answer": "Jo Nesbø"
+  },
+  {
+    "id": 160,
+    "question": "Hvilken romanfigur angriper vindmøller fordi han tror de er kjemper?",
+    "answer": "Don Quijote"
+  },
+  {
+    "id": 161,
+    "question": "Hvem malte ‘Guernica’ i 1937?",
+    "answer": "Pablo Picasso"
+  },
+  {
+    "id": 162,
+    "question": "Hvilken norsk kunstner står bak skulpturene ‘Sinnataggen’ og ‘Monolitten’ i Oslo?",
+    "answer": "Gustav Vigeland"
+  },
+  {
+    "id": 163,
+    "question": "Hva kalles et ord som ‘regninger’, som kan leses likt forfra og bakfra?",
+    "answer": "Et palindrom"
+  },
+  {
+    "id": 164,
+    "question": "Hvilken norrøn gud har gitt navn til ukedagen torsdag?",
+    "answer": "Tor"
+  },
+  {
+    "id": 165,
+    "question": "Hva kalles ord med motsatt betydning, som ‘varm’ og ‘kald’?",
+    "answer": "Antonymer"
+  },
+  {
+    "id": 166,
+    "question": "Hvem komponerte ‘Morgenstemning’ og ‘I Dovregubbens hall’?",
+    "answer": "Edvard Grieg"
+  },
+  {
+    "id": 167,
+    "question": "Med hvilken sang vant Bobbysocks Eurovision Song Contest i 1985?",
+    "answer": "La det swinge"
+  },
+  {
+    "id": 168,
+    "question": "Hvilket britisk band ga ut albumet ‘The Dark Side of the Moon’ i 1973?",
+    "answer": "Pink Floyd"
+  },
+  {
+    "id": 169,
+    "question": "Hvem komponerte de fire fiolinkonsertene som er kjent som ‘De fire årstider’?",
+    "answer": "Antonio Vivaldi"
+  },
+  {
+    "id": 170,
+    "question": "Hva kalles det å synge uten instrumentalt akkompagnement?",
+    "answer": "A cappella"
+  },
+  {
+    "id": 171,
+    "question": "Hvem regisserte animasjonsfilmen ‘Flåklypa Grand Prix’ fra 1975?",
+    "answer": "Ivo Caprino"
+  },
+  {
+    "id": 172,
+    "question": "Hva heter kafeen der de seks vennene i TV-serien ‘Friends’ pleier å møtes?",
+    "answer": "Central Perk"
+  },
+  {
+    "id": 173,
+    "question": "Hvem spilte tittelrollen i filmen ‘Forrest Gump’ fra 1994?",
+    "answer": "Tom Hanks"
+  },
+  {
+    "id": 174,
+    "question": "I hvilket land foregår handlingen i Bong Joon-hos film ‘Parasitt’ fra 2019?",
+    "answer": "Sør-Korea"
+  },
+  {
+    "id": 175,
+    "question": "Hvilket instrument er Lisa Simpson mest kjent for å spille?",
+    "answer": "Saksofon"
+  },
+  {
+    "id": 176,
+    "question": "Hvilken norsk by arrangerte vinter-OL i 1994?",
+    "answer": "Lillehammer"
+  },
+  {
+    "id": 177,
+    "question": "Hvilke to idretter kombineres i skiskyting?",
+    "answer": "Langrenn og skyting"
+  },
+  {
+    "id": 178,
+    "question": "Hva betyr det å få en ‘birdie’ i golf?",
+    "answer": "Å bruke ett slag mindre enn hullets par"
+  },
+  {
+    "id": 179,
+    "question": "Hvor mange kilometer er et maratonløp?",
+    "answer": "42,195 kilometer"
+  },
+  {
+    "id": 180,
+    "question": "Hvilken farge har trøya til sammenlagtlederen i Tour de France?",
+    "answer": "Gul"
+  },
+  {
+    "id": 181,
+    "question": "I hvilken idrett prøver spillerne å få steinene nærmest mulig midten av ‘huset’?",
+    "answer": "Curling"
+  },
+  {
+    "id": 182,
+    "question": "Hvilket land slo Norge i finalen da kvinnelandslaget vant fotball-VM i 1995?",
+    "answer": "Tyskland"
+  },
+  {
+    "id": 183,
+    "question": "Hva kalles det når man flytter kongen og et tårn i samme trekk i sjakk?",
+    "answer": "Rokade"
+  },
+  {
+    "id": 184,
+    "question": "Hvor mange poeng gir et treff i det lille røde feltet midt på en vanlig dartskive?",
+    "answer": "50 poeng"
+  },
+  {
+    "id": 185,
+    "question": "Hvilken farge har kula som gir sju poeng i snooker?",
+    "answer": "Svart"
+  },
+  {
+    "id": 186,
+    "question": "Hvilken belgfrukt er hovedingrediensen i tradisjonell hummus?",
+    "answer": "Kikerter"
+  },
+  {
+    "id": 187,
+    "question": "Hva maler man og blander med sukker for å lage marsipan?",
+    "answer": "Mandler"
+  },
+  {
+    "id": 188,
+    "question": "Hvilket krydder består av tørkede, røde tråder fra en type krokus?",
+    "answer": "Safran"
+  },
+  {
+    "id": 189,
+    "question": "Hva heter den kalde spanske suppen som ofte lages av tomat, agurk og paprika?",
+    "answer": "Gazpacho"
+  },
+  {
+    "id": 190,
+    "question": "Hvilken ost brukes tradisjonelt i den italienske desserten tiramisu?",
+    "answer": "Mascarpone"
+  },
+  {
+    "id": 191,
+    "question": "Hva heter den greske sausen som lages av yoghurt, agurk og hvitløk?",
+    "answer": "Tzatziki"
+  },
+  {
+    "id": 192,
+    "question": "Hvilken del av kaneltreet brukes til å lage krydderet kanel?",
+    "answer": "Innerbarken"
+  },
+  {
+    "id": 193,
+    "question": "Hvilken frukt tørker man for å lage svisker?",
+    "answer": "Plommer"
+  },
+  {
+    "id": 194,
+    "question": "Hva heter den koreanske retten der man ofte fermenterer kinakål med chili og hvitløk?",
+    "answer": "Kimchi"
+  },
+  {
+    "id": 195,
+    "question": "Hva kalles væsken som blir igjen når ostemassen skilles fra melken?",
+    "answer": "Myse"
+  },
+  {
+    "id": 196,
+    "question": "Hva heter det minste beinet i menneskekroppen?",
+    "answer": "Stigbøylen i mellomøret"
+  },
+  {
+    "id": 197,
+    "question": "Hvilket organ produserer insulin i menneskekroppen?",
+    "answer": "Bukspyttkjertelen"
+  },
+  {
+    "id": 198,
+    "question": "Hva heter muskelen som skiller brysthulen fra bukhulen og hjelper oss å puste?",
+    "answer": "Mellomgulvet (diafragma)"
+  },
+  {
+    "id": 199,
+    "question": "Hvilket stoff i de røde blodcellene frakter oksygen rundt i kroppen?",
+    "answer": "Hemoglobin"
+  },
+  {
+    "id": 200,
+    "question": "Hva er det eneste partallet som også er et primtall?",
+    "answer": "2"
   }
 ]
